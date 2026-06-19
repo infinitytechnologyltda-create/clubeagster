@@ -1,0 +1,2652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clube Agster - Clube de Desbravadores</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Site oficial do Clube de Desbravadores Agster da IASD Parque Europa. Conheça nossa história, nossos integrantes e faça parte dessa aventura heroica!">
+  <meta name="keywords" content="Desbravadores, Clube Agster, IASD, Parque Europa, UCB, APS, DSA, Adventista, São Paulo">
+  <meta name="author" content="Clube Agster">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Russo+One&family=Bangers&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Custom cursor with smooth transitions -->
+  <div id="custom-cursor">
+    <div class="cursor-icon default-icon"></div>
+    <div class="cursor-icon pointer-icon"></div>
+    <div class="cursor-icon click-icon"></div>
+  </div>
+
+  <!-- Page Transition Overlay (Superhero Comic Style) -->
+  <div id="page-transition-overlay" class="page-transition-overlay active initial-load">
+    <div class="transition-panel-left"></div>
+    <div class="transition-panel-right"></div>
+    <div class="light-beam beam-left"></div>
+    <div class="light-beam beam-right"></div>
+    <!-- Central Divider Line for Trail Effect -->
+    <div class="transition-center-line">
+      <div class="line-half-left"></div>
+      <div class="line-half-right"></div>
+    </div>
+    <!-- Sparkling light dot at the leading tip of the line -->
+    <div class="transition-line-glow-dot"></div>
+    <!-- Central Elements Wrapper (Globe & Logo) -->
+    <div class="transition-central-wrapper">
+      <div class="impact-shockwave"></div>
+      <!-- Earth Globe (starts in center) -->
+      <img src="/assets/terra.png" alt="Globo Terra" class="transition-terra-img">
+      <!-- Logo Agster (revealed after impact) -->
+      <img src="/assets/clubeagsterlogotipo.png" alt="Logotipo Clube Agster" class="transition-logo-img">
+    </div>
+    <!-- Logo Desbravadores shown on top of everything during transition effect -->
+    <img src="/assets/logodesbravadores.png" alt="Logo Desbravador" class="transition-desbravador-logo-img">
+  </div>
+
+  <!-- Background Canvas/Glows for Superhero Theme -->
+  <div class="bg-energy-glow glow-1"></div>
+  <div class="bg-energy-glow glow-2"></div>
+  <div class="bg-grid-texture"></div>
+
+  <!-- Mobile Toggle Button -->
+  <button id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Abrir Menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+  <!-- Sidebar Menu (Transparent Glassmorphism) -->
+  <aside id="sidebar-menu" class="sidebar">
+    <!-- Sidebar background video -->
+    <div class="sidebar-video-bg">
+      <video autoplay loop muted playsinline id="sidebar-bg-video">
+        <source src="/assets/menulateral.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="sidebar-header">
+      <img src="/assets/clubeagsterlogotipo.png" alt="Logotipo Clube Agster" class="sidebar-logo">
+      <h1 class="sidebar-title">CLUBE AGSTER</h1>
+      <p class="sidebar-subtitle">5ª Região - APS</p>
+      <!-- Visor indicativo de página (Requested by User) -->
+      <div class="sidebar-visor" id="sidebar-visor">
+        <span class="visor-label">VISOR GERAL</span>
+        <span class="visor-text" id="visor-page-name">INÍCIO</span>
+      </div>
+    </div>
+    
+    <nav class="sidebar-nav">
+      <ul>
+        <li>
+          <a href="#home" class="nav-link active" data-target="home">
+            <img src="/assets/inicio.png" class="nav-icon-img" alt="Início"> <span>Início</span>
+          </a>
+        </li>
+        <li>
+          <a href="#historia" class="nav-link" data-target="historia">
+            <img src="/assets/clubeagsterlogotipo.png" class="nav-icon-img" alt="Nossa História"> <span>Nossa História</span>
+          </a>
+        </li>
+        <li>
+          <a href="#desbravadores" class="nav-link" data-target="desbravadores">
+            <img src="/assets/logodesbravadores.png" class="nav-icon-img" alt="Desbravadores"> <span>Desbravadores</span>
+          </a>
+        </li>
+        <li>
+          <a href="#integrantes" class="nav-link" data-target="integrantes">
+            <img src="/assets/lencodes.png" class="nav-icon-img" alt="Os Heróis"> <span>Os Heróis</span>
+          </a>
+        </li>
+        <li>
+          <a href="#albuns" class="nav-link" data-target="albuns">
+            <img src="/assets/colecao.png" class="nav-icon-img" alt="Coleções"> <span>Coleções</span>
+          </a>
+        </li>
+        <li>
+          <a href="#news" class="nav-link" data-target="news">
+            <img src="/assets/noticias.png" class="nav-icon-img" alt="Agster News"> <span>Agster News</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contato" class="nav-link" data-target="contato">
+            <img src="/assets/doeecontate.png" class="nav-icon-img" alt="Doe e Contate"> <span>Doe e Contate</span>
+          </a>
+        </li>
+        <li>
+          <a href="#participar" class="nav-link" data-target="participar">
+            <img src="/assets/participar.png" class="nav-icon-img" alt="Participar!"> <span>Participar!</span>
+          </a>
+        </li>
+        <li>
+          <a href="#agradecimentos" class="nav-link" data-target="agradecimentos">
+            <img src="/assets/agradecimentos.png" class="nav-icon-img" alt="Agradecimento"> <span>Agradecimento</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+    
+    <!-- SECTION 1: HOME (INÍCIO) -->
+    <section id="home" class="page-section active">
+      <!-- Scroll Background Canvas -->
+      <div class="home-scroll-bg">
+        <canvas id="home-scroll-canvas"></canvas>
+        <div class="home-scroll-bg-gray-overlay"></div>
+      </div>
+
+      <!-- Floating Sticky Logo -->
+      <div class="home-sticky-logo-wrapper">
+        <div class="home-logo-fade-overlay"></div>
+        <img src="/assets/iasdpqeuropa.png" alt="Logo IASD" class="home-sticky-extra-logo logo-iasd">
+        <img src="/assets/clubeagsterlogotipo.png" alt="Logotipo Oficial Clube Agster" class="home-sticky-logo">
+        <img src="/assets/logodesbravadores.png" alt="Logo Desbravador" class="home-sticky-desbravador-logo">
+        <img src="/assets/fundoinfinity.png" alt="Logo Infinity" class="home-sticky-extra-logo logo-infinity">
+      </div>
+
+      <!-- Purposes Hero Card (emerges from behind logo) -->
+      <div class="purposes-hero-floating" id="purposes-hero-floating">
+        <div class="purposes-header-card purposes-header-card--floating" style="--card-glow: var(--accent-gold-glow);">
+          <div class="purposes-badge">
+            NOSSO CLUBE, NOSSO CHAMADO
+          </div>
+          <h2 class="hero-laser-reveal">Agster Clube de Desbravadores</h2>
+          <div class="motto-box">
+            <span class="motto-label">LEMA OFICIAL</span>
+            <p class="motto-text">"A mensagem do advento a todo o mundo em minha geração."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-container">
+        <!-- Spacer placeholder where the logo used to be -->
+        <div class="hero-logo-placeholder"></div>
+        <h2 class="hero-title hero-laser-reveal">Treinando Heróis para a Eternidade</h2>
+        <p class="hero-description hero-laser-reveal">
+          Mais do que acampar e fazer nós: somos uma força dedicada a servir a comunidade, desenvolver a mente, o físico e o caráter, e levar a mensagem do evangelho de Jesus a cada geração.
+        </p>
+        <div class="hero-actions hero-laser-reveal">
+          <a href="#desbravadores" class="btn btn-primary" onclick="navigateToSection('desbravadores')">
+            Os Desbravadores
+          </a>
+          <a href="#historia" class="btn btn-secondary" onclick="navigateToSection('historia')">
+            Nossa Origem
+          </a>
+        </div>
+      </div>
+
+      <!-- Home Split Layout -->
+      <div class="home-split-layout">
+        <!-- Left Column -->
+        <div class="home-column home-left-column">
+          <!-- Aventura e Sobrevivência -->
+          <div class="feature-card" data-animate="fade-right" style="--card-glow: var(--accent-red-glow);">
+          <div class="card-icon"><img src="/assets/branco.png" class="card-icon-img" alt="Aventura"></div>
+            <h3>Aventura e Sobrevivência</h3>
+            <p>Acampamentos, pioneiria, sobrevivência na selva e contato íntimo com a natureza criada por Deus.</p>
+          </div>
+
+          <!-- Ação Social e Cidadania -->
+          <div class="feature-card" data-animate="fade-right" style="--card-glow: var(--accent-gold-glow);">
+            <div class="card-icon"><img src="/assets/branco.png" class="card-icon-img" alt="Ação Social"></div>
+            <h3>Ação Social e Cidadania</h3>
+            <p>Ajudamos o próximo, limpamos praças, distribuímos alimentos e servimos como verdadeiros heróis comunitários.</p>
+          </div>
+
+          <!-- Quem são -->
+          <div class="purpose-item-card" data-animate="fade-right" style="--card-glow: var(--accent-blue-glow);">
+            <div class="p-card-icon"><img src="/assets/branco.png" class="card-icon-img" alt="Quem são"></div>
+            <h3>Quem são</h3>
+            <p>Clube juvenil da Igreja Adventista do Sétimo Dia voltado para crianças e adolescentes, geralmente de 10 a 15 anos.</p>
+          </div>
+
+
+          <!-- Valores Fundamentais -->
+          <div class="foundation-card" data-animate="fade-right" style="--card-glow: var(--accent-gold-glow);">
+            <div class="f-card-header">
+              <i class="fa-solid fa-shield-halved"></i>
+              <h3>Valores Fundamentais</h3>
+            </div>
+            <ul class="values-list">
+              <li><i class="fa-solid fa-check"></i> Disciplina</li>
+              <li><i class="fa-solid fa-check"></i> Respeito</li>
+              <li><i class="fa-solid fa-check"></i> Responsabilidade</li>
+              <li><i class="fa-solid fa-check"></i> Companheirismo</li>
+              <li><i class="fa-solid fa-check"></i> Serviço ao próximo</li>
+              <li><i class="fa-solid fa-check"></i> Amor a Deus</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Center Spacer for Sticky Logo -->
+        <div class="home-center-spacer"></div>
+
+        <!-- Right Column -->
+        <div class="home-column home-right-column">
+          <!-- Crescimento Espiritual -->
+          <div class="feature-card" data-animate="fade-left" style="--card-glow: var(--accent-blue-glow);">
+            <div class="card-icon"><img src="/assets/branco.png" class="card-icon-img" alt="Crescimento Espiritual"></div>
+            <h3>Crescimento Espiritual</h3>
+            <p>Estudo bíblico, classes regulares de liderança e compromisso diário com a mensagem de salvação.</p>
+          </div>
+
+          <!-- Propósito -->
+          <div class="purpose-item-card" data-animate="fade-left" style="--card-glow: var(--accent-gold-glow);">
+            <div class="p-card-icon"><img src="/assets/branco.png" class="card-icon-img" alt="Propósito"></div>
+            <h3>Propósito</h3>
+            <p>Desenvolver o físico, o mental, o social e o espiritual por meio de atividades educativas e comunitárias.</p>
+          </div>
+
+          <!-- Presença mundial -->
+          <div class="purpose-item-card" data-animate="fade-left" style="--card-glow: var(--accent-blue-glow);">
+            <div class="p-card-icon"><img src="/assets/branco.png" class="card-icon-img" alt="Presença mundial"></div>
+            <h3>Presença mundial</h3>
+            <p>O movimento está presente em diversos países e reúne milhões de participantes em clubes locais pelo mundo.</p>
+          </div>
+
+
+          <!-- Objetivo -->
+          <div class="foundation-card" data-animate="fade-left" style="--card-glow: var(--accent-blue-glow);">
+            <div class="f-card-header">
+              <i class="fa-solid fa-flag-checkered"></i>
+              <h3>Objetivo</h3>
+            </div>
+            <p class="objective-text">
+              Preparar e formar jovens com bom caráter e bom coração, preparados para servir à sociedade, à família e à comunidade, incentivando hábitos saudáveis, liderança e crescimento pessoal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HISTÓRIA -->
+    <section id="historia" class="page-section">
+      <!-- Background Video -->
+      <div class="historia-video-bg">
+        <video autoplay loop muted playsinline id="historia-bg-video">
+          <source src="/assets/fundonossahistoria.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos HTML5.
+        </video>
+      </div>
+
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-timeline"></i> OS ARQUIVOS DA ORIGEM</span>
+        <h2 class="section-title">A Saga do Clube Agster</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="timeline-slider-container">
+        
+        <!-- Dotted line horizontal track with phase indicators -->
+        <div class="timeline-horizontal-track">
+          <div class="timeline-horizontal-line"></div>
+          <div class="timeline-nodes">
+            <button class="timeline-node active" data-index="0">
+              <span class="node-icon">✦</span>
+              <span class="node-label">1. Origem</span>
+            </button>
+            <button class="timeline-node" data-index="1">
+              <span class="node-icon">✦</span>
+              <span class="node-label">2. A Saga</span>
+            </button>
+            <button class="timeline-node" data-index="2">
+              <span class="node-icon">✦</span>
+              <span class="node-label">3. O Desafio</span>
+            </button>
+            <button class="timeline-node" data-index="3">
+              <span class="node-icon">✦</span>
+              <span class="node-label">4. Liderança</span>
+            </button>
+            <button class="timeline-node" data-index="4">
+              <span class="node-icon">✦</span>
+              <span class="node-label">5. Continuidade</span>
+            </button>
+            <button class="timeline-node" data-index="5">
+              <span class="node-icon">✦</span>
+              <span class="node-label">6. Parcerias</span>
+            </button>
+            <button class="timeline-node" data-index="6">
+              <span class="node-icon">✦</span>
+              <span class="node-label">7. Legado</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Slider Panels -->
+        <div class="comic-timeline-slider">
+          <!-- Slide Item 1 -->
+          <div class="timeline-panel large-panel active" data-index="0" data-animate="fade-right">
+            <div class="comic-panel-card primary-border">
+              <div class="panel-badge">FASE 1: A ORIGEM</div>
+              <div class="card-inner-grid">
+                <div class="panel-content">
+                  <h3>A Primeira Reunião</h3>
+                  <div class="desc-wrapper">
+                    <p class="timeline-desc">
+                      No final do ano de 2002, a semente da nossa história foi officially plantada. Foi realizada a primeira reunião do clube que, naquele momento inicial, receberia o nome de <strong>Porto Seguro</strong>. Essa grande jornada de fé e coragem teve início graças à determinação e visão de <strong>Valdeci</strong>, o pioneiro fundador a quem fazemos questão de prestar esta honrosa menção!
+                    </p>
+                  </div>
+                </div>
+                <div class="panel-image-wrapper">
+                  <img src="/assets/fase1.png" alt="Primeira Reunião do Clube" class="panel-phase-img">
+                </div>
+              </div>
+              <img src="/assets/branco.png" alt="Selo Branco" class="panel-icon-left">
+              <div class="panel-effect">BAM!</div>
+            </div>
+          </div>
+
+          <!-- Slide Item 2 -->
+          <div class="timeline-panel" data-index="1" data-animate="fade-left">
+            <div class="comic-panel-card gold-border">
+              <div class="panel-badge">FASE 2: A SAGA</div>
+              <div class="card-inner-grid">
+                <div class="panel-content">
+                  <h3>A Saga</h3>
+                  <div class="desc-wrapper">
+                    <p class="timeline-desc">
+                      As primeiras reuniões daquela pioneira saga ganharam um lar na casa do <strong>Sr. Gabriel</strong>. Ele generosamente abriu as portas de sua residência para que os jovens pudessem se congregar regularmente, fortalecendo a fé e a união do pequeno grupo.
+                    </p>
+                  </div>
+                </div>
+                <div class="panel-image-wrapper">
+                  <img src="/assets/fase2.png" alt="Reunião na Casa do Sr Gabriel" class="panel-phase-img">
+                </div>
+              </div>
+              <img src="/assets/amarelo.png" alt="Selo Amarelo" class="panel-icon-left">
+              <div class="panel-effect">POW!</div>
+            </div>
+          </div>
+
+          <!-- Slide Item 3 -->
+          <div class="timeline-panel" data-index="2" data-animate="fade-right">
+            <div class="comic-panel-card blue-border">
+              <div class="panel-badge">FASE 3: O DESAFIO</div>
+              <div class="card-inner-grid">
+                <div class="panel-content">
+                  <h3>A Jornada de Waldecir</h3>
+                  <div class="desc-wrapper">
+                    <p class="timeline-desc">
+                      Diante da falta de recursos e apoio estruturado na época, Waldecir enfrentou grandes barreiras locais. Mantendo sua chama viva, ele acabou partindo para o Canadá, onde hoje atua como um desbravador de altíssimo nível.
+                    </p>
+                  </div>
+                </div>
+                <div class="panel-image-wrapper">
+                  <img src="/assets/fase3.png" alt="Waldecir no Canadá" class="panel-phase-img">
+                </div>
+              </div>
+              <img src="/assets/azul.png" alt="Selo Azul" class="panel-icon-left">
+              <div class="panel-effect">CRASH!</div>
+            </div>
+          </div>
+
+          <!-- Slide Item 4 -->
+          <div class="timeline-panel" data-index="3" data-animate="fade-left">
+            <div class="comic-panel-card primary-border">
+              <div class="panel-badge">FASE 4: A LIDERANÇA</div>
+              <div class="card-inner-grid">
+                <div class="panel-content">
+                  <h3>O Escudo da Fé de Luciana</h3>
+                  <div class="desc-wrapper">
+                    <p class="timeline-desc">
+                      Vendo a chama prestes a se apagar, <strong>Luciana Sodré</strong>, membra do Grupo do Parque Europa, assumiu a missão. Movida pelo profundo desejo de salvar do pecado e guiar no serviço, ela aceitou o desafio de continuar e fundar oficialmente o Clube Agster.
+                    </p>
+                  </div>
+                </div>
+                <div class="panel-image-wrapper">
+                  <img src="/assets/fase4.png" alt="Luciana Sodré Liderança" class="panel-phase-img">
+                </div>
+              </div>
+              <img src="/assets/branco.png" alt="Selo Branco" class="panel-icon-left">
+              <div class="panel-effect">BOOM!</div>
+            </div>
+          </div>
+
+          <!-- Slide Item 5 -->
+          <div class="timeline-panel" data-index="4" data-animate="fade-right">
+            <div class="comic-panel-card gold-border">
+              <div class="panel-badge">FASE 5: A CONTINUIDADE</div>
+              <div class="card-inner-grid">
+                <div class="panel-content">
+                  <h3>A Determinação de Maria Reis</h3>
+                  <div class="desc-wrapper">
+                    <p class="timeline-desc">
+                      Após a saída de Luciana, <strong>Maria Reis</strong> assumiu a liderança com profunda fé e determinação. Ela continuou acreditando no potencial dos jovens e liderou o clube até os dias de hoje, garantindo que a chama do Agster permanecesse acesa e inspirando novas gerações.
+                    </p>
+                  </div>
+                </div>
+                <div class="panel-image-wrapper">
+                  <img src="/assets/fase5.png" alt="Maria Reis Continuidade" class="panel-phase-img">
+                </div>
+              </div>
+              <img src="/assets/amarelo.png" alt="Selo Amarelo" class="panel-icon-left">
+              <div class="panel-effect">FORÇA!</div>
+            </div>
+          </div>
+
+          <!-- Slide Item 6 -->
+          <div class="timeline-panel" data-index="5" data-animate="fade-left">
+            <div class="comic-panel-card blue-border">
+              <div class="panel-badge">FASE 6: AS PARCERIAS</div>
+              <div class="card-inner-grid">
+                <div class="panel-content">
+                  <h3>União e Suporte</h3>
+                  <div class="desc-wrapper">
+                    <p class="timeline-desc">
+                      Com o crescimento do clube, o Agster passou a contar com o apoio de parceiros locais, da comunidade e de empresas que acreditaram em nosso projeto. Essas ajudas foram fundamentais para adquirir materiais, organizar acampamentos e ampliar nosso impacto social.
+                    </p>
+                  </div>
+                </div>
+                <div class="panel-image-wrapper">
+                  <img src="/assets/fase6.png" alt="Parcerias e União" class="panel-phase-img">
+                </div>
+              </div>
+              <img src="/assets/azul.png" alt="Selo Azul" class="panel-icon-left">
+              <div class="panel-effect">IMPACTO!</div>
+            </div>
+          </div>
+
+          <!-- Slide Item 7 -->
+          <div class="timeline-panel" data-index="6" data-animate="fade-right">
+            <div class="comic-panel-card primary-border">
+              <div class="panel-badge">FASE 7: O LEGADO VIVO</div>
+              <div class="card-inner-grid">
+                <div class="panel-content">
+                  <h3>Instruir para Servir</h3>
+                  <div class="desc-wrapper">
+                    <p class="timeline-desc">
+                      Hoje, o Clube Agster está mais vivo e atualizado do que nunca. Com uma liderança capacitada e desbravadores motivados, estamos prontos para seguir firmes na missão de salvar do pecado, instruir no serviço e guiar cada jovem no caminho de Deus.
+                    </p>
+                  </div>
+                </div>
+                <div class="panel-image-wrapper">
+                  <img src="/assets/fase7.png" alt="Legado Vivo" class="panel-phase-img">
+                </div>
+              </div>
+              <img src="/assets/branco.png" alt="Selo Branco" class="panel-icon-left">
+              <div class="panel-effect">AVANTE!</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slider Navigation Arrows -->
+        <div class="timeline-slider-nav">
+          <button class="timeline-nav-arrow prev-arrow" aria-label="Voltar Fase">
+            <i class="fa-solid fa-arrow-left"></i> ANTERIOR
+          </button>
+          <button class="timeline-nav-arrow next-arrow" aria-label="Avançar Fase">
+            PRÓXIMA <i class="fa-solid fa-arrow-right"></i>
+          </button>
+      </div>
+    </section>
+
+    <!-- SECTION 3: DESBRAVADORES -->
+    <section id="desbravadores" class="page-section">
+      <!-- Background Video -->
+      <div class="desbravadores-video-bg">
+        <video autoplay loop muted playsinline id="desbravadores-bg-video">
+          <source src="/assets/desbravadoresbandeiravideo.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos HTML5.
+        </video>
+      </div>
+
+      <!-- Volume Control Guide -->
+      <div class="desbravadores-volume-control">
+        <i class="fa-solid fa-volume-low" id="volume-icon"></i>
+        <input type="range" id="desbravadores-volume-slider" min="0" max="1" step="0.05" value="0.3" aria-label="Volume do Hino">
+      </div>
+
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-circle-info"></i> BANCO DE DADOS HEROICO</span>
+        <img src="/assets/logodesbravadores.png" alt="Símbolo Oficial Desbravadores" class="desbravadores-logo">
+        <h1 class="desbravadores-hero-title">Desbravadores</h1>
+        <h2 class="section-title">O que são os Desbravadores?</h2>
+        <p class="section-subtitle">Os Desbravadores são um clube mundial voltado para crianças e adolescentes, geralmente entre 10 e 15 anos, mantido pela Igreja Adventista do Sétimo Dia. O programa busca desenvolver o crescimento físico, mental, social e espiritual dos jovens por meio de atividades educativas, recreativas e de serviço à comunidade.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Sub-seção: Banco de Dados de Ilustrações (Slider) -->
+      <div class="desbravadores-sub-section ilustracoes-slider-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-images"></i> Banco de Dados de Ilustrações</h3>
+        <div class="ilustracoes-slider-container">
+          <button class="ilustracoes-slider-btn prev-btn" id="ilu-prev-btn" aria-label="Imagem Anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          
+          <div class="ilustracoes-slider-wrapper">
+            <div class="ilustracoes-slide active" data-index="0">
+              <img src="/assets/111.png" alt="Ilustração Desbravador 111">
+              <div class="ilustracoes-slide-badge">ARQUIVO #111</div>
+            </div>
+            <div class="ilustracoes-slide" data-index="1">
+              <img src="/assets/222.png" alt="Ilustração Desbravador 222">
+              <div class="ilustracoes-slide-badge">ARQUIVO #222</div>
+            </div>
+            <div class="ilustracoes-slide" data-index="2">
+              <img src="/assets/444.png" alt="Ilustração Desbravador 444">
+              <div class="ilustracoes-slide-badge">ARQUIVO #444</div>
+            </div>
+            <div class="ilustracoes-slide" data-index="3">
+              <img src="/assets/333.png" alt="Ilustração Desbravador 333">
+              <div class="ilustracoes-slide-badge">ARQUIVO #333</div>
+            </div>
+            <div class="ilustracoes-slide" data-index="4">
+              <img src="/assets/555.png" alt="Ilustração Desbravador 555">
+              <div class="ilustracoes-slide-badge">ARQUIVO #555</div>
+            </div>
+            <div class="ilustracoes-slide" data-index="5">
+              <img src="/assets/666.png" alt="Ilustração Desbravador 666">
+              <div class="ilustracoes-slide-badge">ARQUIVO #666</div>
+            </div>
+          </div>
+          
+          <button class="ilustracoes-slider-btn next-btn" id="ilu-next-btn" aria-label="Próxima Imagem">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+
+          <!-- Slider Indicators -->
+          <div class="ilustracoes-slider-indicators">
+            <span class="ilu-indicator active" data-index="0"></span>
+            <span class="ilu-indicator" data-index="1"></span>
+            <span class="ilu-indicator" data-index="2"></span>
+            <span class="ilu-indicator" data-index="3"></span>
+            <span class="ilu-indicator" data-index="4"></span>
+            <span class="ilu-indicator" data-index="5"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid de Introdução: Missão -->
+      <div class="desbravadores-grid">
+        <!-- Card Especial: Missão (Super Power Card) -->
+        <div class="desbravadores-card superpower-card full-width-card" data-animate="fade-up" style="--card-glow: var(--accent-gold-glow);">
+          <div class="d-card-header">
+            <img src="/assets/lencodes.png" alt="Lenço dos Desbravadores" class="superpower-card-logo">
+            <h3>MISSÃO OFICIAL</h3>
+          </div>
+          <div class="d-card-body superpower-body">
+            <h4 class="superpower-title">A missão dos Desbravadores é:</h4>
+            <div class="mission-quote-box">
+              <p class="mission-quote">"Salvar do pecado e guiar no serviço."</p>
+            </div>
+            <p class="superpower-desc">Isso significa ajudar os jovens a desenvolverem um relacionamento com Deus, construírem um bom caráter e aprenderem a servir ao próximo de forma prática.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Acampamentos -->
+      <div class="desbravadores-sub-section acampamentos-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-tent"></i> Acampamentos</h3>
+        
+        <div class="acampamentos-content-block">
+          <p class="acampamentos-intro" style="color: #ffffff; margin-bottom: 1.5rem;">
+            Os acampamentos são a essência da vida de um Desbravador. Nessas aventuras ao ar livre, colocamos em prática tudo o que aprendemos sobre sobrevivência, liderança e comunhão com a natureza:
+          </p>
+          <ul class="acampamentos-list">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--accent-gold);"></i> Montagem de barracas.</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--accent-gold);"></i> Orientação por bússola.</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--accent-gold);"></i> Primeiros socorros.</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--accent-gold);"></i> Sobrevivência básica.</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--accent-gold);"></i> Nós e amarras.</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--accent-gold);"></i> Cozinha ao ar livre.</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--accent-gold);"></i> Trabalho em equipe.</li>
+          </ul>
+        </div>
+
+        <div class="acampamentos-carousel-container">
+          <button class="acampamentos-carousel-btn prev-btn" id="acamp-prev-btn" aria-label="Imagem Anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          
+          <div class="acampamentos-carousel-wrapper">
+            <div class="acamp-slide active" data-index="0">
+              <div class="acamp-photo-card" style="--card-glow: var(--accent-gold-glow);">
+                <img src="/assets/acamp1.png" alt="Acamp1" onerror="this.src='https://placehold.co/600x450/18181b/ffffff?text=Acamp1'">
+              </div>
+            </div>
+            <div class="acamp-slide" data-index="1">
+              <div class="acamp-photo-card" style="--card-glow: var(--accent-blue-glow);">
+                <img src="/assets/acamp2.png" alt="Acamp2" onerror="this.src='https://placehold.co/600x450/18181b/ffffff?text=Acamp2'">
+              </div>
+            </div>
+            <div class="acamp-slide" data-index="2">
+              <div class="acamp-photo-card" style="--card-glow: var(--accent-red-glow);">
+                <img src="/assets/acamp3.png" alt="Acamp3" onerror="this.src='https://placehold.co/600x450/18181b/ffffff?text=Acamp3'">
+              </div>
+            </div>
+            <div class="acamp-slide" data-index="3">
+              <div class="acamp-video-card" style="--card-glow: var(--accent-blue-glow);">
+                <div class="video-wrapper">
+                  <video id="acamp-video" controls preload="metadata">
+                    <source src="/assets/acamp4video.mp4" type="video/mp4">
+                    Seu navegador não suporta a reprodução deste vídeo.
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <button class="acampamentos-carousel-btn next-btn" id="acamp-next-btn" aria-label="Próxima Imagem">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+
+          <!-- Carousel Indicators -->
+          <div class="acampamentos-carousel-indicators">
+            <span class="acamp-indicator active" data-index="0"></span>
+            <span class="acamp-indicator" data-index="1"></span>
+            <span class="acamp-indicator" data-index="2"></span>
+            <span class="acamp-indicator" data-index="3"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Classes de Especialidades -->
+      <div class="desbravadores-sub-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-circle-nodes"></i> Classes de Especialidades</h3>
+        <div class="especialidades-carousel-container" id="especialidades-carousel-container">
+          <div class="especialidades-carousel-track" id="especialidades-carousel-track">
+            <!-- Set 1 -->
+            <div class="especialidade-item" style="--card-glow: var(--accent-gold-glow);"><img src="/assets/cienciasaude.png" alt="Ciência e Saúde"><span>Ciência e Saúde</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-blue-glow);"><img src="/assets/estudonatureza.png" alt="Estudo da Natureza"><span>Estudo da Natureza</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-red-glow);"><img src="/assets/habilidadesdomesticas.png" alt="Habilidades Domésticas"><span>Habilidades Domésticas</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-gold-glow);"><img src="/assets/artesehabilidadesmanuais.png" alt="Artes e Habilidades Manuais"><span>Artes Manuais</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-blue-glow);"><img src="/assets/atividadesrecreativas.png" alt="Atividades Recreativas"><span>Recreativas</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-red-glow);"><img src="/assets/atividadesmissionarias.png" alt="Atividades Missionárias"><span>Missionárias</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-gold-glow);"><img src="/assets/atividadesagricolas.png" alt="Atividades Agrícolas"><span>Agrícolas</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-blue-glow);"><img src="/assets/adra.png" alt="ADRA"><span>ADRA</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-red-glow);"><img src="/assets/mestrados.png" alt="Mestrados"><span>Mestrados</span></div>
+
+            <!-- Set 2 (Duplicado para o loop infinito sem pulo) -->
+            <div class="especialidade-item" style="--card-glow: var(--accent-gold-glow);"><img src="/assets/cienciasaude.png" alt="Ciência e Saúde"><span>Ciência e Saúde</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-blue-glow);"><img src="/assets/estudonatureza.png" alt="Estudo da Natureza"><span>Estudo da Natureza</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-red-glow);"><img src="/assets/habilidadesdomesticas.png" alt="Habilidades Domésticas"><span>Habilidades Domésticas</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-gold-glow);"><img src="/assets/artesehabilidadesmanuais.png" alt="Artes e Habilidades Manuais"><span>Artes Manuais</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-blue-glow);"><img src="/assets/atividadesrecreativas.png" alt="Atividades Recreativas"><span>Recreativas</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-red-glow);"><img src="/assets/atividadesmissionarias.png" alt="Atividades Missionárias"><span>Missionárias</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-gold-glow);"><img src="/assets/atividadesagricolas.png" alt="Atividades Agrícolas"><span>Agrícolas</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-blue-glow);"><img src="/assets/adra.png" alt="ADRA"><span>ADRA</span></div>
+            <div class="especialidade-item" style="--card-glow: var(--accent-red-glow);"><img src="/assets/mestrados.png" alt="Mestrados"><span>Mestrados</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Projetos Comunitários -->
+      <div class="desbravadores-sub-section comunitarios-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-hand-holding-heart"></i> Projetos Comunitários</h3>
+        <div class="comunitarios-layout-grid">
+          <div class="sub-section-image-block" style="--card-glow: var(--accent-red-glow);">
+            <img src="/assets/comunitario.png" alt="Projetos Comunitários" class="sub-section-img">
+          </div>
+          <div class="comunitarios-content-block" style="--card-glow: var(--accent-red-glow);">
+            <p class="comunitarios-intro" style="color: #ffffff; font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem;">
+              Os Desbravadores realizam uma série de iniciativas de auxílio e impacto social para servir à comunidade de forma activa e prática:
+            </p>
+            <ul class="comunitarios-list" style="display: flex; flex-direction: column; gap: 0.8rem; list-style: none; padding: 0; margin: 0;">
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-red);"></i> Campanhas de arrecadação de alimentos.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-red);"></i> Doação de roupas.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-red);"></i> Limpeza de praças.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-red);"></i> Visitas a hospitais.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-red);"></i> Visitas a asilos.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-red);"></i> Ajuda em desastres naturais.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-red);"></i> Projetos ambientais.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Liderança -->
+      <div class="desbravadores-sub-section lideranca-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-users-gear"></i> Liderança</h3>
+        <div class="lideranca-layout-grid">
+          <div class="sub-section-image-block" style="--card-glow: var(--accent-blue-glow);">
+            <img src="/assets/lideranca.png" alt="Liderança" class="sub-section-img">
+          </div>
+          <div class="lideranca-content-block" style="--card-glow: var(--accent-blue-glow);">
+            <p class="lideranca-intro" style="color: #ffffff; font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem;">
+              O clube atua no desenvolvimento pessoal de cada juvenil, ensinando valiosas competências administrativas e interpessoais:
+            </p>
+            <ul class="lideranca-list" style="display: flex; flex-direction: column; gap: 0.8rem; list-style: none; padding: 0; margin: 0 0 1.5rem 0;">
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-blue);"></i> Organização.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-blue);"></i> Responsabilidade.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-blue);"></i> Planejamento.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-blue);"></i> Trabalho em equipe.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-blue);"></i> Comunicação.</li>
+              <li style="font-family: var(--font-title); font-size: 1.05rem; color: #ffffff; display: flex; align-items: center; gap: 0.75rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-blue);"></i> Resolução de problemas.</li>
+            </ul>
+            <p class="lideranca-outro" style="color: #ffffff; font-size: 1.05rem; line-height: 1.7; font-weight: 500; border-top: 1px dashed rgba(255, 255, 255, 0.1); padding-top: 1.25rem; margin: 0;">
+              Muitos jovens desenvolvem habilidades de liderança que utilizam durante toda a vida.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Estrutura do Clube -->
+      <div class="desbravadores-sub-section estrutura-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-sitemap"></i> Estrutura do Clube</h3>
+        <div class="estrutura-layout-grid">
+          <div class="sub-section-image-block" style="--card-glow: var(--accent-gold-glow);">
+            <img src="/assets/estrutura.png" alt="Estrutura do Clube" class="sub-section-img">
+          </div>
+          <div class="estrutura-left-col" style="display: flex; flex-direction: column; gap: 2.5rem;">
+            <!-- Bloco Diretoria -->
+            <div class="estrutura-content-block" style="--card-glow: var(--accent-gold-glow);">
+              <h4 class="estrutura-sub-title" style="font-family: var(--font-title); font-size: 1.15rem; color: #ffffff; text-transform: uppercase; margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-crown" style="color: var(--accent-gold);"></i> Organização do Clube</h4>
+              <p style="color: #ffffff; font-size: 1rem; line-height: 1.6; margin-bottom: 1.25rem;">Um clube normalmente é composto por:</p>
+              <ul class="estrutura-list" style="display: flex; flex-direction: column; gap: 0.75rem; list-style: none; padding: 0; margin: 0;">
+                <li style="font-size: 1rem; color: #ffffff; display: flex; flex-direction: column; gap: 0.25rem;">
+                  <span style="font-family: var(--font-title); color: #ffffff; display: flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-chevron-right" style="color: var(--accent-gold); font-size: 0.8rem;"></i> Diretoria</span>
+                  <ul style="list-style: none; padding-left: 1.75rem; display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.92rem; color: rgba(255,255,255,0.8);">
+                    <li>• Diretor</li>
+                    <li>• Diretor Associado</li>
+                    <li>• Secretário</li>
+                    <li>• Tesoureiro</li>
+                  </ul>
+                </li>
+                <li style="font-family: var(--font-title); font-size: 1rem; color: #ffffff; display: flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-chevron-right" style="color: var(--accent-gold); font-size: 0.8rem;"></i> Conselheiros</li>
+                <li style="font-family: var(--font-title); font-size: 1rem; color: #ffffff; display: flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-chevron-right" style="color: var(--accent-gold); font-size: 0.8rem;"></i> Unidades</li>
+              </ul>
+            </div>
+
+            <!-- Bloco Unidades -->
+            <div class="estrutura-content-block" style="--card-glow: var(--accent-gold-glow);">
+              <h4 class="estrutura-sub-title" style="font-family: var(--font-title); font-size: 1.15rem; color: #ffffff; text-transform: uppercase; margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-people-group" style="color: var(--accent-gold);"></i> Divisão por Unidades</h4>
+              <p style="color: #ffffff; font-size: 1rem; line-height: 1.6; margin-bottom: 1.25rem;">
+                Os desbravadores são divididos em pequenos grupos chamados unidades. Cada unidade possui:
+              </p>
+              <ul class="unidades-list-items" style="display: flex; flex-direction: column; gap: 0.6rem; list-style: none; padding: 0; margin: 0 0 1.25rem 0;">
+                <li style="font-family: var(--font-title); font-size: 0.95rem; color: #ffffff; display: flex; align-items: center; gap: 0.6rem;"><i class="fa-solid fa-check" style="color: var(--accent-gold);"></i> Nome próprio.</li>
+                <li style="font-family: var(--font-title); font-size: 0.95rem; color: #ffffff; display: flex; align-items: center; gap: 0.6rem;"><i class="fa-solid fa-check" style="color: var(--accent-gold);"></i> Bandeirim.</li>
+                <li style="font-family: var(--font-title); font-size: 0.95rem; color: #ffffff; display: flex; align-items: center; gap: 0.6rem;"><i class="fa-solid fa-check" style="color: var(--accent-gold);"></i> Grito de guerra.</li>
+                <li style="font-family: var(--font-title); font-size: 0.95rem; color: #ffffff; display: flex; align-items: center; gap: 0.6rem;"><i class="fa-solid fa-check" style="color: var(--accent-gold);"></i> Capitão.</li>
+                <li style="font-family: var(--font-title); font-size: 0.95rem; color: #ffffff; display: flex; align-items: center; gap: 0.6rem;"><i class="fa-solid fa-check" style="color: var(--accent-gold);"></i> Secretário.</li>
+              </ul>
+              <p style="color: #ffffff; font-size: 1rem; line-height: 1.6; font-weight: 500; border-top: 1px dashed rgba(255, 255, 255, 0.1); padding-top: 1rem; margin: 0;">
+                Isso estimula a cooperação e o espírito de equipe.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Classes Regulares -->
+      <div class="desbravadores-sub-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-graduation-cap"></i> Classes Regulares</h3>
+        <div class="classes-regulares-carousel-container" id="classes-regulares-carousel-container">
+          <div class="classes-regulares-carousel-track" id="classes-regulares-carousel-track">
+            <!-- Set 1 -->
+            <div class="classe-card" style="--card-glow: var(--accent-blue-glow);">
+              <img src="/assets/amigo.jpg" alt="Classe Amigo" class="classe-img">
+              <div class="classe-info">
+                <h4>Amigo</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-gold-glow);">
+              <img src="/assets/companheiro.jpg" alt="Classe Companheiro" class="classe-img">
+              <div class="classe-info">
+                <h4>Companheiro</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-red-glow);">
+              <img src="/assets/pesquisar.jpg" alt="Classe Pesquisador" class="classe-img">
+              <div class="classe-info">
+                <h4>Pesquisador</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-blue-glow);">
+              <img src="/assets/piorneiro.jpg" alt="Classe Pioneiro" class="classe-img">
+              <div class="classe-info">
+                <h4>Pioneiro</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-gold-glow);">
+              <img src="/assets/excursionista.jpg" alt="Classe Excursionista" class="classe-img">
+              <div class="classe-info">
+                <h4>Excursionista</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-red-glow);">
+              <img src="/assets/guia.jpg" alt="Classe Guia" class="classe-img">
+              <div class="classe-info">
+                <h4>Guia</h4>
+              </div>
+            </div>
+
+            <!-- Set 2 (Duplicado para o loop infinito sem pulo) -->
+            <div class="classe-card" style="--card-glow: var(--accent-blue-glow);">
+              <img src="/assets/amigo.jpg" alt="Classe Amigo" class="classe-img">
+              <div class="classe-info">
+                <h4>Amigo</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-gold-glow);">
+              <img src="/assets/companheiro.jpg" alt="Classe Companheiro" class="classe-img">
+              <div class="classe-info">
+                <h4>Companheiro</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-red-glow);">
+              <img src="/assets/pesquisar.jpg" alt="Classe Pesquisador" class="classe-img">
+              <div class="classe-info">
+                <h4>Pesquisador</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-blue-glow);">
+              <img src="/assets/piorneiro.jpg" alt="Classe Pioneiro" class="classe-img">
+              <div class="classe-info">
+                <h4>Pioneiro</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-gold-glow);">
+              <img src="/assets/excursionista.jpg" alt="Classe Excursionista" class="classe-img">
+              <div class="classe-info">
+                <h4>Excursionista</h4>
+              </div>
+            </div>
+            <div class="classe-card" style="--card-glow: var(--accent-red-glow);">
+              <img src="/assets/guia.jpg" alt="Classe Guia" class="classe-img">
+              <div class="classe-info">
+                <h4>Guia</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Camporis -->
+      <div class="desbravadores-sub-section camporis-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-tent"></i> Camporis</h3>
+        <div class="camporis-content-block" style="--card-glow: var(--accent-blue-glow);">
+            <p class="camporis-intro" style="color: #ffffff; font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem;">
+              Os Camporis são grandes encontros de Desbravadores que reúnem milhares de jovens em megaestruturas de acampamento. Neles acontecem:
+            </p>
+            <div class="campori-activities-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem;">
+              <span class="campori-activity-chip" style="font-family: var(--font-title); font-size: 0.9rem; color: #ffffff; background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); padding: 0.6rem; border-radius: 8px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 0.5rem;"><i class="fa-solid fa-star" style="color: var(--accent-blue);"></i> Competições</span>
+              <span class="campori-activity-chip" style="font-family: var(--font-title); font-size: 0.9rem; color: #ffffff; background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); padding: 0.6rem; border-radius: 8px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 0.5rem;"><i class="fa-solid fa-music" style="color: var(--accent-blue);"></i> Apresentações</span>
+              <span class="campori-activity-chip" style="font-family: var(--font-title); font-size: 0.9rem; color: #ffffff; background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); padding: 0.6rem; border-radius: 8px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 0.5rem;"><i class="fa-solid fa-person-walking" style="color: var(--accent-blue);"></i> Desfiles</span>
+              <span class="campori-activity-chip" style="font-family: var(--font-title); font-size: 0.9rem; color: #ffffff; background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); padding: 0.6rem; border-radius: 8px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 0.5rem;"><i class="fa-solid fa-award" style="color: var(--accent-blue);"></i> Investiduras</span>
+              <span class="campori-activity-chip" style="font-family: var(--font-title); font-size: 0.9rem; color: #ffffff; background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); padding: 0.6rem; border-radius: 8px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 0.5rem;"><i class="fa-solid fa-hand-holding-heart" style="color: var(--accent-blue);"></i> Projetos missionários</span>
+              <span class="campori-activity-chip" style="font-family: var(--font-title); font-size: 0.9rem; color: #ffffff; background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); padding: 0.6rem; border-radius: 8px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 0.5rem;"><i class="fa-solid fa-person-praying" style="color: var(--accent-blue);"></i> Pregações</span>
+              <span class="campori-activity-chip" style="font-family: var(--font-title); font-size: 0.9rem; color: #ffffff; background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); padding: 0.6rem; border-radius: 8px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 0.5rem;"><i class="fa-solid fa-face-smile" style="color: var(--accent-blue);"></i> Atividades recreativas</span>
+            </div>
+            <p class="campori-note" style="color: #ffffff; font-size: 1.05rem; line-height: 1.7; font-weight: 500; border-top: 1px dashed rgba(255, 255, 255, 0.1); padding-top: 1.25rem; margin: 0; display: flex; align-items: center; gap: 0.6rem;">
+              <i class="fa-solid fa-circle-info" style="color: var(--accent-blue);"></i> Alguns Camporis reúnem dezenas de milhares de participantes.
+            </p>
+          </div>
+        </div>
+ 
+        <div class="camporis-photos-row">
+          <div class="campori-photo-card" style="--card-glow: var(--accent-blue-glow);">
+            <img src="/assets/Campori1.png" alt="Campori 1">
+            <div class="campori-photo-info">
+              <h4>Campori 1</h4>
+            </div>
+          </div>
+          <div class="campori-photo-card" style="--card-glow: var(--accent-blue-glow);">
+            <img src="/assets/Campori2.png" alt="Campori 2">
+            <div class="campori-photo-info">
+              <h4>Campori 2</h4>
+            </div>
+          </div>
+          <div class="campori-photo-card" style="--card-glow: var(--accent-blue-glow);">
+            <img src="/assets/Campori3.png" alt="Campori 3">
+            <div class="campori-photo-info">
+              <h4>Campori 3</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Símbolos dos Desbravadores -->
+      <div class="desbravadores-sub-section simbolos-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-icons"></i> Símbolos dos Desbravadores</h3>
+
+
+        <!-- Galeria de Imagens dos Símbolos -->
+        <div class="simbolos-images-grid" style="margin-top: 2.5rem;">
+          <div class="simbolo-img-card" style="--card-glow: var(--accent-gold-glow);">
+            <img src="/assets/1.jpg" alt="Símbolo 1" class="simbolo-gallery-img">
+          </div>
+          <div class="simbolo-img-card" style="--card-glow: var(--accent-gold-glow);">
+            <img src="/assets/2.jpg" alt="Símbolo 2" class="simbolo-gallery-img">
+          </div>
+          <div class="simbolo-img-card" style="--card-glow: var(--accent-gold-glow);">
+            <img src="/assets/3.jpg" alt="Símbolo 3" class="simbolo-gallery-img">
+          </div>
+          <div class="simbolo-img-card" style="--card-glow: var(--accent-gold-glow);">
+            <img src="/assets/4.jpg" alt="Símbolo 4" class="simbolo-gallery-img">
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Filosofia dos Desbravadores -->
+      <div class="desbravadores-sub-section filosofia-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-brain"></i> Filosofia dos Desbravadores</h3>
+        <div class="filosofia-layout-grid">
+          <div class="filosofia-content-block" style="--card-glow: var(--accent-blue-glow);">
+            <p class="filosofia-intro" style="color: #ffffff; font-size: 1.05rem; line-height: 1.7; margin-bottom: 2rem; text-align: center;">
+              O programa é baseado em seis pilares fundamentais de crescimento e serviço:
+            </p>
+            <div class="filosofia-pillars-grid">
+              <div class="pillar-card-item" style="--card-glow: var(--accent-blue-glow);">
+                <i class="fa-solid fa-dove"></i>
+                <span>Desenvolvimento espiritual</span>
+              </div>
+              <div class="pillar-card-item" style="--card-glow: var(--accent-blue-glow);">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <span>Desenvolvimento físico</span>
+              </div>
+              <div class="pillar-card-item" style="--card-glow: var(--accent-blue-glow);">
+                <i class="fa-solid fa-brain"></i>
+                <span>Desenvolvimento mental</span>
+              </div>
+              <div class="pillar-card-item" style="--card-glow: var(--accent-blue-glow);">
+                <i class="fa-solid fa-users"></i>
+                <span>Desenvolvimento social</span>
+              </div>
+              <div class="pillar-card-item" style="--card-glow: var(--accent-blue-glow);">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <span>Serviço à comunidade</span>
+              </div>
+              <div class="pillar-card-item" style="--card-glow: var(--accent-blue-glow);">
+                <i class="fa-solid fa-users-gear"></i>
+                <span>Formação de liderança</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Cards Colecionáveis -->
+      <div class="desbravadores-sub-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-clone"></i> Cards Colecionáveis das Unidades</h3>
+        <div class="cards-colecionaveis-grid">
+          <div class="colecionavel-card" style="--card-glow: var(--accent-red-glow);">
+            <div class="colecionavel-card-inner">
+              <img src="/assets/vermelhocard.png" alt="Card Vermelho" class="colecionavel-img">
+              <div class="colecionavel-info">
+                <h4>Card Vermelho</h4>
+              </div>
+            </div>
+          </div>
+          <div class="colecionavel-card" style="--card-glow: var(--accent-blue-glow);">
+            <div class="colecionavel-card-inner">
+              <img src="/assets/azulcard.png" alt="Card Azul" class="colecionavel-img">
+              <div class="colecionavel-info">
+                <h4>Card Azul</h4>
+              </div>
+            </div>
+          </div>
+          <div class="colecionavel-card" style="--card-glow: var(--accent-gold-glow);">
+            <div class="colecionavel-card-inner">
+              <img src="/assets/amarelocard.png" alt="Card Amarelo" class="colecionavel-img">
+              <div class="colecionavel-info">
+                <h4>Card Amarelo</h4>
+              </div>
+            </div>
+          </div>
+          <div class="colecionavel-card" style="--card-glow: var(--accent-silver-glow);">
+            <div class="colecionavel-card-inner">
+              <img src="/assets/brancocard.png" alt="Card Branco" class="colecionavel-img">
+              <div class="colecionavel-info">
+                <h4>Card Branco</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-seção: Conquistas Especiais -->
+      <div class="desbravadores-sub-section" data-animate="fade-up">
+        <h3 class="sub-section-title"><i class="fa-solid fa-award"></i> Conquistas Especiais 1212-1515</h3>
+        <div class="conquistas-especiais-grid">
+          <div class="especial-card" style="--card-glow: var(--accent-gold-glow);">
+            <img src="/assets/1212.png" alt="Código 1212" class="especial-img">
+            <div class="especial-info">
+              <h4>Código 1212</h4>
+            </div>
+          </div>
+          <div class="especial-card" style="--card-glow: var(--accent-blue-glow);">
+            <img src="/assets/1313.png" alt="Código 1313" class="especial-img">
+            <div class="especial-info">
+              <h4>Código 1313</h4>
+            </div>
+          </div>
+          <div class="especial-card" style="--card-glow: var(--accent-red-glow);">
+            <img src="/assets/1414.png" alt="Código 1414" class="especial-img">
+            <div class="especial-info">
+              <h4>Código 1414</h4>
+            </div>
+          </div>
+          <div class="especial-card" style="--card-glow: var(--accent-silver-glow);">
+            <img src="/assets/1515.png" alt="Código 1515" class="especial-img">
+            <div class="especial-info">
+              <h4>Código 1515</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTEGRANTES -->
+    <section id="integrantes" class="page-section">
+      <!-- Background Video -->
+      <div class="integrantes-video-bg">
+        <video autoplay loop muted playsinline id="integrantes-bg-video">
+          <source src="/assets/Osheroisfundo.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos HTML5.
+        </video>
+      </div>
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-users-viewfinder"></i> REGISTRO DE MEMBROS</span>
+        <h2 class="section-title">Os Heróis do Clube Agster</h2>
+        <p class="section-subtitle">Conheça o time lendário por trás da fundação e da manutenção do clube.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Categories Tabs Menu -->
+      <div class="members-tabs" data-animate="fade-up">
+        <button class="tab-btn active" data-category="diretoria"><i class="fa-solid fa-crown"></i> Diretoria</button>
+        <button class="tab-btn" data-category="desbravadores"><i class="fa-solid fa-users"></i> Desbravadores</button>
+        <button class="tab-btn" data-category="conselheiros"><i class="fa-solid fa-compass"></i> Conselheiros</button>
+        <button class="tab-btn" data-category="parceiros"><i class="fa-solid fa-handshake"></i> Parceiros</button>
+      </div>
+
+      <!-- Carousel Component -->
+      <div class="carousel-container" data-animate="pop-in">
+        <div class="carousel-wrapper" id="carousel-wrapper">
+          
+          <!-- MEMBER 3: Luciana Sodré (Diretoria Category) -->
+          <div class="carousel-slide active" data-category="diretoria" data-index="0">
+            <div class="member-card rank-director">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/41b1c270-1a4c-4e73-84cd-f1975431eb50-removebg-preview.png" alt="Luciana Sodré" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Luciana Sodré</h3>
+                    <div class="member-role">Diretora e Fundadora Oficial</div>
+                    <div class="member-codename">"Guardiã da Fé"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Liderança</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Resiliência</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Fé Espiritual</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Luciana Sodré assumiu as rédeas do Clube Agster após a partida de Waldecir. Com amor inabalável e dedicação a Deus, ela fundou oficialmente o clube no Parque Europa, tornando-se o pilar central que sustenta o clube até hoje.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Liderança Espiritual Inabalável</p>
+                      <p><strong>Equipamento:</strong> Bíblia Sagrada &amp; Lenço de Líder</p>
+                      <p><strong>Data de Ativação:</strong> 22/04/2006</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 4: Waldecir (Diretoria Category) -->
+          <div class="carousel-slide" data-category="diretoria" data-index="1">
+            <div class="member-card rank-founder">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/63fc7d89-0245-4b91-a2c8-8c68d34904ce-removebg-preview.png" alt="Waldecir" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Waldecir</h3>
+                    <div class="member-role">Fundador &amp; Idealizador</div>
+                    <div class="member-codename">"Pioneiro de Elite"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Exploração</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 99%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Nós e Amarras</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Iniciativa</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 92%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      O idealizador que deu início às primeiras reuniões na casa do Sr. Gabriel. Atualmente, Waldecir vive no Canadá, onde atua como um desbravador de alto nível, servindo de inspiração internacional para o clube.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Pioneer Survival Skills</p>
+                      <p><strong>Equipamento:</strong> Bússola Militar e Corda de Rapel</p>
+                      <p><strong>Status:</strong> Ativo no Canadá (Operações Externas)</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 5: Alexandre Silva (Diretoria Category) -->
+          <div class="carousel-slide" data-category="diretoria" data-index="2">
+            <div class="member-card rank-director">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/a27a81cf-8da3-4a95-a1cc-b875c4d6ed3f-removebg-preview.png" alt="Alexandre Silva" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Alexandre Silva</h3>
+                    <div class="member-role">Vice-Diretor Operacional</div>
+                    <div class="member-codename">"Arauto da Ação"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Logística</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Sobrevivência</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 94%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Resolução de Crises</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 92%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Alexandre gerencia as operações de campo, a montagem estrutural do QG de acampamento e garante a segurança física e a disciplina dos desbravadores em todas as atividades externas.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Coordenação Tática de Campo</p>
+                      <p><strong>Equipamento:</strong> Rádio Transmissor e Canivete Multi-ferramentas</p>
+                      <p><strong>Missão:</strong> Organizar e guiar a logística de acampamento</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 5.1: Secretária do Clube (Diretoria Category) -->
+          <div class="carousel-slide" data-category="diretoria" data-index="3">
+            <div class="member-card rank-recruit">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/b23e98db-143e-4697-9061-a941cbabb5ec-removebg-preview.png" alt="Secretária do Clube" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Secretária do Clube</h3>
+                    <div class="member-role">Secretaria &amp; Cadastro</div>
+                    <div class="member-codename">"Chanceler da Ordem"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Organização</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Comunicação</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>SGC - Sistema</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Responsável por gerenciar os registros dos desbravadores, admissões, classes concluídas e toda a documentação vital que mantém a ordem administrativa oficial do clube.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Organização Impecável</p>
+                      <p><strong>Equipamento:</strong> Sistema SGC e Fichário de Elite</p>
+                      <p><strong>Missão:</strong> Organizar dados e registros de todas as unidades</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 5.2: Tesoureira do Clube (Diretoria Category) -->
+          <div class="carousel-slide" data-category="diretoria" data-index="4">
+            <div class="member-card rank-recruit">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/b29b99f1-e1eb-48a3-8f56-9019c17b643f-removebg-preview.png" alt="Tesoureira do Clube" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Tesoureira do Clube</h3>
+                    <div class="member-role">Gestão Financeira</div>
+                    <div class="member-codename">"Guardiã do Erário"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Planejamento</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 97%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Transparência</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Economia</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Garante a saúde financeira do clube, organizando o orçamento de acampamentos, mensalidades, campanhas de arrecadação e a compra de equipamentos de alta durabilidade.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Administração Orçamentária</p>
+                      <p><strong>Equipamento:</strong> Livro de Caixa e Planilhas de Sucesso</p>
+                      <p><strong>Missão:</strong> Viabilizar recursos para os grandes eventos do clube</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 5.3: Instrutor Geral (Diretoria Category) -->
+          <div class="carousel-slide" data-category="diretoria" data-index="5">
+            <div class="member-card rank-founder">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/c18a01b2-9da5-47d0-9147-d5320778b6fd-removebg-preview.png" alt="Instrutor Geral" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Instrutor Geral</h3>
+                    <div class="member-role">Ensino de Classes &amp; Especialidades</div>
+                    <div class="member-codename">"Mestre das Habilidades"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Nós e Amarras</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Primeiros Socorros</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Sobrevivência</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Garante que todos os jovens aprendam as técnicas corretas de sobrevivência, pioneirismo, nós e amarras, primeiros socorros e completem seus cartões de especialidades com rigor.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Conhecimento Técnico Amplo</p>
+                      <p><strong>Equipamento:</strong> Corda de Amarras e Estojo de Primeiros Socorros</p>
+                      <p><strong>Missão:</strong> Instruir os heróis nas técnicas da selva e sobrevivência</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 5.4: Conselheira Geral (Diretoria Category) -->
+          <div class="carousel-slide" data-category="diretoria" data-index="6">
+            <div class="member-card rank-director">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/f914b088-4f14-41fd-8a8b-3a8c309f5658-removebg-preview.png" alt="Conselheira Geral" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Conselheira Geral</h3>
+                    <div class="member-role">Apoio a Conselheiras e Unidades</div>
+                    <div class="member-codename">"Matriarca das Trilhas"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Aconselhamento</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Empatia</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Liderança Feminina</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Coordena as conselheiras das unidades femininas, cuidando da disciplina, do crescimento espiritual, da integração e fornecendo mentoria direta em todas as atividades do clube.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Mentoria e Guia Empática</p>
+                      <p><strong>Equipamento:</strong> Manual do Conselheiro e Apito</p>
+                      <p><strong>Missão:</strong> Desenvolver o caráter e a fé das desbravadoras</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 5.5: Almoxarife de Campo (Diretoria Category) -->
+          <div class="carousel-slide" data-category="diretoria" data-index="7">
+            <div class="member-card rank-founder">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/f97099a5-e6f3-4469-9cb0-3e26b2b57412-removebg-preview.png" alt="Almoxarife de Campo" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Almoxarife de Campo</h3>
+                    <div class="member-role">Controle de Equipamento &amp; Camping</div>
+                    <div class="member-codename">"Zelador de Acampamentos"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Inventário</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 99%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Manutenção</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Organização</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 93%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Zela por todas as barracas, mastros, panelas, ferramentas, cordas e suprimentos de camping, assegurando que tudo esteja conservado, limpo e pronto para montagem rápida do QG.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Logística de Inventário Geral</p>
+                      <p><strong>Equipamento:</strong> Caixa de Ferramentas e Planilha de Almoxarifado</p>
+                      <p><strong>Missão:</strong> Manter a integridade de todas as estruturas físicas do clube</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 5.6: Coordenadora de Classes (Diretoria Category) -->
+          <div class="carousel-slide" data-category="diretoria" data-index="8">
+            <div class="member-card rank-recruit">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/Diretoriaagster/f9de0a7d-bbf4-40a4-b7f0-e9d08a8debb6-removebg-preview.png" alt="Coordenadora de Classes" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Coordenadora de Classes</h3>
+                    <div class="member-role">Educação e Classes Regulares</div>
+                    <div class="member-codename">"Mentora Intelectual"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Acompanhamento</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Didática</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Estudos</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Supervisiona o cumprimento dos requisitos intelectuais e de exploração do manual de desbravadores, garantindo que os jovens passem nas avaliações e alcancem a investidura de lenço.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Mentoria Pedagógica Eficaz</p>
+                      <p><strong>Equipamento:</strong> Manuais de Classe e Crachás de Investidura</p>
+                      <p><strong>Missão:</strong> Guiar o progresso intelectual e a investidura geral</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 1: Desbravadores (Desbravadores Category) -->
+          <div class="carousel-slide" data-category="desbravadores" data-index="9">
+            <div class="member-card rank-recruit">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/avatar_recruta.png" alt="Desbravador do Agster" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Desbravadores</h3>
+                    <div class="member-role">O Corpo de Elite</div>
+                    <div class="member-codename">"Aventureiros do Amanhã"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Trabalho em Equipe</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Energia</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Curiosidade</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Representando a força vital do Clube Agster: a juventude ativa! Meninos e meninas divididos em unidades, que estudam especialidades, completam classes e guardam o lenço de desbravador com honra e dedicação.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Aprendizado Acelerado e União</p>
+                      <p><strong>Equipamento:</strong> Lenço Amarelo e Livro de Classes</p>
+                      <p><strong>Missão:</strong> Serem a luz do mundo e heróis da eternidade</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 2: Líderes de Unidade (Desbravadores Category) -->
+          <div class="carousel-slide" data-category="desbravadores" data-index="10">
+            <div class="member-card rank-recruit">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/avatar_lider_unidade.png" alt="Líder de Unidade" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Líderes de Unidade</h3>
+                    <div class="member-role">Comando de Linha de Frente</div>
+                    <div class="member-codename">"Guardiões da Patrulha"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Trabalho em Equipe</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Resolução de Conflitos</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 90%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Orientação Técnica</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 94%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Os capitães e secretários de cada unidade que gerenciam seus companheiros nas reuniões semanais, carregando o banderim com orgulho e liderando pelo exemplo em todos os acampamentos.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Liderança Inspiradora</p>
+                      <p><strong>Equipamento:</strong> Banderim da Unidade e Apito Militar</p>
+                      <p><strong>Missão:</strong> Guiar a patrulha rumo à excelência física e técnica</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 6: Conselheiro de Elite (Conselheiros Category) -->
+          <div class="carousel-slide" data-category="conselheiros" data-index="11">
+            <div class="member-card rank-founder">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/avatar_conselheiro.png" alt="Conselheiro de Elite" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Conselheiro de Elite</h3>
+                    <div class="member-role">Mentor de Unidade</div>
+                    <div class="member-codename">"Sentinela da Classe"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Empatia</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 97%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Sobrevivência</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Instrução Técnica</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 92%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      O elo direto entre a diretoria e os desbravadores, aconselhando individualmente cada jovem na unidade, instruindo especialidades e garantindo que ninguém seja deixado para trás.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Mentoria Paciente e Escuta Ativa</p>
+                      <p><strong>Equipamento:</strong> Manual de Especialidades e Lanterna</p>
+                      <p><strong>Missão:</strong> Auxiliar os desbravadores nas classes regulares</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 7: Capelão do Clube (Conselheiros Category) -->
+          <div class="carousel-slide" data-category="conselheiros" data-index="12">
+            <div class="member-card rank-director">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/avatar_capelao.png" alt="Capelão do Clube" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Capelão do Clube</h3>
+                    <div class="member-role">Guia Espiritual</div>
+                    <div class="member-codename">"Guia da Aliança"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Fé Inabalável</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Aconselhamento</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Teologia Prática</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      O capelão do Clube Agster cuida da saúde espiritual dos jovens e líderes, ministrando devocionais, classes bíblicas e fornecendo suporte espiritual individualizado em momentos cruciais.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Intercessão de Alto Nível</p>
+                      <p><strong>Equipamento:</strong> Bíblia Sagrada e Violão Acústico</p>
+                      <p><strong>Missão:</strong> Conectar os heróis do clube com o Criador</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 8: Sr. Gabriel (Parceiros Category) -->
+          <div class="carousel-slide" data-category="parceiros" data-index="13">
+            <div class="member-card rank-mentor">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/avatar_gabriel.png" alt="Sr. Gabriel" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Sr. Gabriel</h3>
+                    <div class="member-role">Anfitrião &amp; Co-Fundador</div>
+                    <div class="member-codename">"Suporte Lendário"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Hospitalidade</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Sabedoria</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Base de Apoio</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      O Sr. Gabriel abriu as portas de sua residência para sediar as reuniões embrionárias do clube. Sem a sua hospitalidade e apoio estrutural inicial, a semente do Clube Agster não teria encontrado terra fértil para germinar.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Sabedoria Acolhedora</p>
+                      <p><strong>Equipamento:</strong> O Lar Acolhedor (Base de Operações)</p>
+                      <p><strong>Missão:</strong> Fornecer refúgio e suporte ao clube</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 9: IASD Parque Europa (Parceiros Category) -->
+          <div class="carousel-slide" data-category="parceiros" data-index="14">
+            <div class="member-card rank-mentor">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/avatar_iasd.png" alt="IASD Parque Europa" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">IASD Parque Europa</h3>
+                    <div class="member-role">Base de Operações e Apoio</div>
+                    <div class="member-codename">"Quartel-General"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Suporte Físico</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Sustentação Espiritual</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Parceria Social</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      A Igreja Adventista do Parque Europa é o lar do Clube Agster, provendo a infraestrutura física, recursos e a cobertura espiritual fundamental para a manutenção de todas as atividades regulares.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Sustentação de Aliança</p>
+                      <p><strong>Equipamento:</strong> Salas de Instrução e Auditório Principal</p>
+                      <p><strong>Missão:</strong> Oferecer solo fértil para o crescimento dos jovens</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEMBER 10: Rede de Pais (Parceiros Category) -->
+          <div class="carousel-slide" data-category="parceiros" data-index="15">
+            <div class="member-card rank-mentor">
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="member-photo-container">
+                    <img src="/assets/avatar_pais.png" alt="Rede de Pais" class="member-photo">
+                    <div class="hero-glow-ring"></div>
+                  </div>
+                  <div class="member-info-box">
+                    <h3 class="member-name">Rede de Pais</h3>
+                    <div class="member-role">Suporte de Retaguarda</div>
+                    <div class="member-codename">"Pilar Invisível"</div>
+                    
+                    <div class="stats-container">
+                      <div class="stat-row">
+                        <span>Amor Incondicional</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Logística de Cozinha</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                      </div>
+                      <div class="stat-row">
+                        <span>Apoio Geral</span>
+                        <div class="stat-bar"><div class="stat-fill" style="width: 90%;"></div></div>
+                      </div>
+                    </div>
+                    <button class="btn-flip-card">Ver Ficha Técnica <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+                
+                <div class="card-back">
+                  <div class="member-info-box">
+                    <h3>Ficha Técnica</h3>
+                    <div class="divider"></div>
+                    <p class="member-bio">
+                      Os pais e responsáveis dos desbravadores formam o pilar de retaguarda fundamental do clube, ajudando em eventos, preparando as refeições nos acampamentos e incentivando os jovens.
+                    </p>
+                    <div class="member-specs">
+                      <p><strong>Superpoder:</strong> Dedicação Incondicional</p>
+                      <p><strong>Equipamento:</strong> Cozinha de Campanha e Frota de Apoio</p>
+                      <p><strong>Missão:</strong> Garantir a participação segura dos filhos nas missões</p>
+                    </div>
+                    <button class="btn-flip-card btn-back">Voltar <i class="fa-solid fa-rotate"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Carousel Navigation Controls -->
+        <button class="carousel-control prev" id="carousel-prev" aria-label="Anterior">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="carousel-control next" id="carousel-next" aria-label="Próximo">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators" id="carousel-indicators">
+          <span class="indicator active" data-index="0"></span>
+          <span class="indicator" data-index="1"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: ÁLBUNS (ÁLBUM DE FIGURINHAS) -->
+    <section id="albuns" class="page-section">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-folder-open"></i> ARQUIVO SECRETO</span>
+        <h2 class="section-title">Álbuns e Figurinhas Agster</h2>
+        <p class="section-subtitle">Abra pacotes diários de figurinhas e complete o álbum com os desbravadores, líderes e mascotes do clube.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="album-hub">
+        <!-- Pack Opening Area -->
+        <div class="pack-area" data-animate="fade-right">
+          <div class="pack-card-container">
+            <div id="pack-flash-overlay" class="pack-flash-overlay"></div>
+            <div class="pack-wrapper" id="pack-wrapper">
+              <div class="pack-glow"></div>
+              <div class="pack-graphic">
+                <div class="pack-face-front">
+                  <img src="/assets/clubeagsterlogotipo.png" alt="Logotipo Agster" class="pack-logo">
+                  <h3>CLUBE AGSTER</h3>
+                  <div class="pack-badge">PACOTE DIÁRIO</div>
+                  <span class="pack-comic-sfx">ABRA-ME!</span>
+                </div>
+                <div class="pack-face-back"></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pack-controls">
+            <div id="earned-packs-counter" class="earned-packs-badge hidden">
+              <i class="fa-solid fa-gift"></i> Pacotes Extras: <strong id="earned-count">0</strong>
+            </div>
+            <button id="btn-open-pack" class="btn btn-primary">
+              <i class="fa-solid fa-box-open"></i> Abrir Pacotinho
+            </button>
+            <div id="pack-timer" class="pack-timer-text hidden">Próximo pacote em: <span id="timer-countdown">00:00:00</span></div>
+            <button id="btn-tictactoe" class="btn btn-secondary btn-game">
+              <i class="fa-solid fa-gamepad"></i> Jogo da Velha
+            </button>
+          </div>
+
+          <!-- Revealed Stickers Overlay/Display -->
+          <div id="revealed-stickers-container" class="revealed-container hidden">
+            <h4>Figurinha Encontrada!</h4>
+            <div class="revealed-grid" id="revealed-grid">
+              <!-- Dynamically populated via JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Album Display Area -->
+        <div class="album-area" data-animate="fade-left">
+          <div class="album-stats">
+            <div class="stat-bar-container">
+              <span>Progresso do Álbum</span>
+              <div class="album-progress-bar">
+                <div class="progress-fill" id="album-progress-fill" style="width: 0%;"></div>
+              </div>
+              <span id="album-progress-text">0 / 61 (0%)</span>
+            </div>
+            <div class="album-duplicates">
+              <i class="fa-solid fa-clone"></i> Repetidas: <span id="duplicate-count">0</span>
+            </div>
+          </div>
+
+          <!-- Album Book -->
+          <div class="album-book" id="album-book">
+            <!-- Left Page -->
+            <div class="album-page left-page" id="album-page-left">
+              <!-- Dynamically filled by JS -->
+            </div>
+            <!-- Right Page -->
+            <div class="album-page right-page" id="album-page-right">
+              <!-- Dynamically filled by JS -->
+            </div>
+          </div>
+
+          <!-- Album Book Navigation -->
+          <div class="album-navigation">
+            <button class="btn-album-nav" id="album-prev">
+              <i class="fa-solid fa-arrow-left-long"></i> Anterior
+            </button>
+            <span class="album-page-number" id="album-page-number">Página 1 de 8</span>
+            <button class="btn-album-nav" id="album-next">
+              Próxima <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tic-Tac-Toe Game Modal -->
+      <div id="tictactoe-modal" class="game-modal hidden">
+        <div class="game-modal-content">
+          <button id="btn-close-game" class="btn-close-modal">&times;</button>
+          <div class="game-header">
+            <h3><i class="fa-solid fa-gamepad"></i> Jogo da Velha Agster</h3>
+            <p>Vença o Mascote do Clube para ganhar +1 Pacotinho de Figurinhas!</p>
+          </div>
+          
+          <div class="difficulty-selector">
+            <span>Dificuldade:</span>
+            <button class="btn-diff active" data-diff="normal">Normal</button>
+            <button class="btn-diff" data-diff="hard">Difícil</button>
+            <button class="btn-diff" data-diff="impossible">Impossível</button>
+          </div>
+
+          <div class="game-status" id="game-status">Sua vez! Você é o X.</div>
+          
+          <div class="tictactoe-board" id="tictactoe-board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+          </div>
+
+          <div class="game-footer">
+            <button id="btn-reset-game" class="btn btn-secondary">
+              <i class="fa-solid fa-rotate-left"></i> Reiniciar Jogo
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: AGSTER NEWS (NOVIDADES E NOTÍCIAS) -->
+    <section id="news" class="page-section">
+      <!-- Background Video -->
+      <div class="news-video-bg">
+        <video autoplay muted playsinline id="news-bg-video">
+          <source src="/assets/agsternews.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos HTML5.
+        </video>
+      </div>
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-newspaper"></i> DIÁRIO AGSTER</span>
+        <h2 class="section-title">Agster News</h2>
+        <p class="section-subtitle">Fique por dentro das últimas notícias, avisos importantes e grandes conquistas do nosso clube.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Filtros e Busca -->
+      <div class="news-filters-wrapper" data-animate="fade-up">
+        <div class="news-filters">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="events">Eventos</button>
+          <button class="filter-btn" data-filter="announcements">Avisos</button>
+          <button class="filter-btn" data-filter="achievements">Conquistas</button>
+        </div>
+        <div class="news-search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="news-search-input" placeholder="Buscar notícias...">
+        </div>
+      </div>
+
+      <!-- Área de Notícias -->
+      <div class="news-container">
+        <!-- Notícia Destaque -->
+        <div class="news-card-featured news-card-item" data-category="events" data-animate="fade-up">
+          <div class="news-featured-badge"><i class="fa-solid fa-star"></i> DESTAQUE</div>
+          <div class="news-featured-content">
+            <span class="news-date"><i class="fa-solid fa-calendar-days"></i> 11 de Junho de 2026</span>
+            <h3 class="news-card-title">Preparações a Todo Vapor para o Campori APS 2026!</h3>
+            <p class="news-card-excerpt">O Clube Agster iniciou oficialmente as reuniões de planejamento e o período de inscrições de vagas para o próximo Campori da Associação Paulista Sul. Sob o lema "Heróis da Fé", nossa delegação está se preparando com treinos físicos de elite, confecção de materiais de acampamento inovadores e um forte programa de desenvolvimento espiritual. Garanta sua vaga com a secretaria do clube e prepare-se para viver a maior aventura do ano!</p>
+            <div class="news-card-footer">
+              <span class="news-tag-category tag-events">Eventos</span>
+              <button class="btn-news-more btn-primary" onclick="alert('Detalhes da Notícia: As reuniões de preparação acontecem todos os domingos às 09:00 no QG. Entre em contato com a Luciana para a ficha de inscrição!')">Ler Comunicado Completo <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grade de Notícias Secundárias -->
+        <div class="news-grid" data-animate="fade-up">
+          
+          <!-- Card 2 -->
+          <div class="news-card news-card-item" data-category="announcements">
+            <div class="news-card-glow-border border-gold"></div>
+            <div class="news-card-inner">
+              <span class="news-date"><i class="fa-solid fa-calendar-days"></i> 05 de Junho de 2026</span>
+              <h3 class="news-card-title">Inscrições Abertas para Novos Desbravadores</h3>
+              <p class="news-card-excerpt">Se você tem entre 10 e 15 anos e quer aprender técnicas de sobrevivência na floresta, acampamento, pioneiria, primeiros socorros e fazer amizades incríveis para a vida toda, junte-se a nós! As matrículas para o segundo semestre de 2026 já estão abertas.</p>
+              <div class="news-card-bottom">
+                <span class="news-tag-category tag-announcements">Avisos</span>
+                <button class="btn-news-link" onclick="alert('Para se inscrever, venha nos visitar em uma reunião de domingo ou mande uma mensagem pelo formulário na seção de Contato!')">Saiba mais <i class="fa-solid fa-chevron-right"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="news-card news-card-item" data-category="achievements">
+            <div class="news-card-glow-border border-blue"></div>
+            <div class="news-card-inner">
+              <span class="news-date"><i class="fa-solid fa-calendar-days"></i> 28 de Maio de 2026</span>
+              <h3 class="news-card-title">Clube Agster Conquista Selo Classe A "5 Estrelas"</h3>
+              <p class="news-card-excerpt">Temos o orgulho de anunciar que o Clube Agster atingiu a pontuação máxima no ranking de avaliação da 5ª Região da APS! Esse resultado consagra o esforço de todos os nossos líderes, conselheiros e desbravadores nas atividades cívicas e espirituais.</p>
+              <div class="news-card-bottom">
+                <span class="news-tag-category tag-achievements">Conquistas</span>
+                <button class="btn-news-link" onclick="alert('Parabéns a toda a liderança e desbravadores! Este selo reflete nossa dedicação ao lema: Salvação e Serviço.')">Saiba mais <i class="fa-solid fa-chevron-right"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="news-card news-card-item" data-category="events">
+            <div class="news-card-glow-border border-gold"></div>
+            <div class="news-card-inner">
+              <span class="news-date"><i class="fa-solid fa-calendar-days"></i> 09 de Junho de 2026</span>
+              <h3 class="news-card-title">Instrução Prática Especial com Corpo de Bombeiros</h3>
+              <p class="news-card-excerpt">No próximo domingo teremos uma atividade conjunta imperdível! Convidados especiais do Corpo de Bombeiros conduzirão um treinamento prático e dinâmico de primeiros socorros avançados e combate a pequenos focos de incêndio no nosso pátio de reuniões.</p>
+              <div class="news-card-bottom">
+                <span class="news-tag-category tag-events">Eventos</span>
+                <button class="btn-news-link" onclick="alert('Reunião imperdível! Leve seu caderno de classes e garanta sua especialidade de Primeiros Socorros!')">Saiba mais <i class="fa-solid fa-chevron-right"></i></button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Newsletter subscription -->
+      <div class="news-newsletter-card" data-animate="fade-up">
+        <div class="newsletter-glow"></div>
+        <div class="newsletter-content">
+          <i class="fa-solid fa-envelope-open-text newsletter-icon"></i>
+          <h3>Fique por Dentro da Rede Agster!</h3>
+          <p>Digite seu e-mail abaixo para assinar nossa newsletter quinzenal e receber boletins de acampamentos e avisos urgentes diretamente.</p>
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" placeholder="Digite seu e-mail de desbravador..." required>
+            <button type="submit" class="btn-primary">Inscrever-se <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+          <div id="newsletter-message" class="newsletter-message" style="display: none;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="participar" class="page-section">
+      <!-- Scroll Background Canvas -->
+      <div class="participar-scroll-bg">
+        <canvas id="participar-scroll-canvas"></canvas>
+      </div>
+
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-envelope-open-text"></i> RECRUTAMENTO DE HERÓIS</span>
+        <h2 class="section-title">Aceite o Desafio</h2>
+        <p class="section-subtitle">Alistamento oficial para o Clube de Desbravadores Agster. Sua jornada começa aqui.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="participar-scroll-container" data-animate="fade-up">
+        <!-- PART 1: Ficha de Recrutamento -->
+        <div class="participar-section-block" id="block-ficha">
+          <div class="participar-card-form">
+            <h3 class="form-title"><i class="fa-solid fa-file-signature"></i> Ficha de Recrutamento</h3>
+            <p class="form-subtitle">Preencha as informações para ativar a sua credencial e ser convocado.</p>
+            
+            <form id="recruit-form" class="recruit-form">
+              <div class="form-group-grid">
+                <div class="form-field">
+                  <label for="recruit-name">Nome Completo</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="recruit-name" placeholder="Como quer ser chamado..." required maxlength="35">
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="recruit-dob">Data de Nascimento</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-calendar"></i>
+                    <input type="date" id="recruit-dob" required>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Parent/Guardian Info (Conditional field shown dynamically in JS) -->
+              <div class="form-field id-guardian-field" id="guardian-field-container" style="display: none;">
+                <label for="recruit-guardian">Nome do Responsável Legal</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-user-shield"></i>
+                  <input type="text" id="recruit-guardian" placeholder="Nome do pai, mãe ou tutor...">
+                </div>
+              </div>
+
+              <div class="form-group-grid">
+                <div class="form-field">
+                  <label for="recruit-phone">WhatsApp / Celular</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" id="recruit-phone" placeholder="(11) 99999-9999" required>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="recruit-motivation">Qual seu maior interesse?</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-compass"></i>
+                    <select id="recruit-motivation">
+                      <option value="aventura">Acampamentos e Trilhas</option>
+                      <option value="amizades">Novas Amizades e Atividades</option>
+                      <option value="lideranca">Liderança e Cidadania</option>
+                      <option value="espiritual">Crescimento Espiritual</option>
+                      <option value="outros">Aprender Nós e Sobrevivência</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-checkbox-field">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="recruit-accept" required>
+                  <span class="custom-checkbox"></span>
+                  <span class="checkbox-text">Eu aceito o chamado e estou pronto para a aventura!</span>
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary recruit-submit-btn">
+                <i class="fa-solid fa-paper-plane"></i> ENVIAR ALISTAMENTO
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- PART 2: Cadastro de Recruta -->
+        <div class="participar-section-block" id="block-credencial">
+          <div class="participar-credential-wrapper">
+            <h3 class="block-title"><i class="fa-solid fa-id-card"></i> Cadastro de Recruta</h3>
+            <p class="block-subtitle">Sua identidade digital de Desbravador. Atualizada em tempo real.</p>
+            
+            <div class="credential-flex-container">
+              <!-- Glassmorphic Credential Card -->
+              <div class="recruit-credential-card" id="recruit-credential">
+                <!-- Neon Glowing lines inside credential -->
+                <div class="credential-glow"></div>
+                
+                <div class="credential-header">
+                  <div class="credential-logos">
+                    <img src="/assets/clubeagsterlogotipo.png" alt="Logo Agster" class="cred-logo-agster">
+                    <img src="/assets/logodesbravadores.png" alt="Logo Desbravadores" class="cred-logo-db">
+                  </div>
+                  <div class="credential-title-box">
+                    <h4 class="cred-main-title">CADASTRO DE RECRUTA</h4>
+                    <p class="cred-subtitle">CLUBE DE DESBRAVADORES AGSTER</p>
+                  </div>
+                </div>
+
+                <div class="credential-body">
+                  <div class="credential-avatar-section">
+                    <div class="credential-avatar-frame">
+                      <img src="/assets/avatar_recruta.png" alt="Foto Recruta" class="credential-avatar-img" id="credential-photo">
+                      <div class="hologram-effect"></div>
+                    </div>
+                    <div class="credential-barcodes">
+                      <div class="css-barcode"></div>
+                      <span class="barcode-num" id="credential-code">AGS-88921-X</span>
+                    </div>
+                  </div>
+
+                  <div class="credential-info-section">
+                    <div class="cred-info-group">
+                      <span class="cred-label">NOME DO RECRUTA</span>
+                      <span class="cred-value" id="cred-display-name">AGUARDANDO FICHA...</span>
+                    </div>
+
+                    <div class="cred-info-group">
+                      <span class="cred-label">CLASSIFICAÇÃO</span>
+                      <span class="cred-value" id="cred-display-class">DESBRAVADOR RECRUTA</span>
+                    </div>
+
+                    <div class="cred-info-group-grid">
+                      <div class="cred-info-group">
+                        <span class="cred-label">QG DESIGNADO</span>
+                        <span class="cred-value">PARQUE EUROPA</span>
+                      </div>
+                      <div class="cred-info-group">
+                        <span class="cred-label">STATUS</span>
+                        <span class="cred-value status-badge" id="cred-display-status">PENDENTE</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="credential-footer">
+                  <div class="credential-seal">
+                    <div class="seal-inner">
+                      <i class="fa-solid fa-shield-halved"></i>
+                      <span>AGSTER</span>
+                    </div>
+                  </div>
+                  <div class="credential-dates">
+                    <p><strong>EXPEDIÇÃO:</strong> 2026</p>
+                    <p><strong>VALIDADE:</strong> ETERNA</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Success Card (Shown after recruitment) -->
+              <div class="alistamento-success-card" id="success-card" style="display: none;">
+                <i class="fa-solid fa-circle-check" style="font-size: 3rem; color: #22c55e; filter: drop-shadow(0 0 10px rgba(34, 197, 94, 0.4));"></i>
+                <h3>Alistamento Aprovado!</h3>
+                <p>Parabéns! Sua credencial oficial do Clube Agster foi ativada com sucesso no QG.</p>
+                <div class="success-qg-info">
+                  <p><strong><i class="fa-solid fa-calendar-days"></i> Reuniões:</strong> Todos os Domingos às 09:00h</p>
+                  <p><strong><i class="fa-solid fa-location-dot"></i> QG:</strong> Parque Europa (IASD Parque Europa)</p>
+                  <p><strong><i class="fa-solid fa-barcode"></i> Código:</strong> <span id="success-code-val">AGS-88921-X</span></p>
+                </div>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0;">Apresente esta credencial digital ao comparecer ao nosso QG para iniciar a sua jornada.</p>
+              </div>
+            </div>
+
+            <!-- State description beneath card -->
+            <div class="credential-instructions" id="credential-instructions">
+              <p><i class="fa-solid fa-info-circle"></i> A credencial acima se atualiza em tempo real enquanto você digita no formulário acima. Aliste-se para ativá-la!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART 3: Lista de Membros -->
+        <div class="participar-section-block" id="block-membros">
+          <div class="membros-list-card">
+            <h3 class="membros-title"><i class="fa-solid fa-users"></i> Recrutas Convocados</h3>
+            <p class="membros-subtitle">Banco de dados oficial do QG. Agentes em estado ativo de alistamento.</p>
+            
+            <div class="membros-grid" id="membros-grid">
+              <!-- Membros inseridos dinamicamente por JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONTATO & QG -->
+    <section id="contato" class="page-section">
+      <!-- Scroll Background Canvas -->
+      <div class="contato-scroll-bg">
+        <canvas id="contato-scroll-canvas"></canvas>
+      </div>
+
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-circle-info"></i> COORDENADAS DO QUARTEL-GENERAL</span>
+        <h2 class="section-title">Quartel-General Agster</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="contact-container">
+        <!-- Contact Info Cards -->
+        <div class="contact-info" data-animate="fade-right">
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-map-pin"></i></div>
+            <div class="info-details">
+              <h4>Endereço / Sede</h4>
+              <p>Avenida Morada Nova, 33</p>
+              <p>São Paulo, Brazil - CEP 04911-040</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-sitemap"></i></div>
+            <div class="info-details">
+              <h4>Divisão de Liderança</h4>
+              <p><strong>APS</strong> - Associação Paulista Sul (5ª Região)</p>
+              <p><strong>UCB</strong> - União Central Brasileira</p>
+              <p><strong>DSA</strong> - Divisão Sul-Americana</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+            <div class="info-details">
+              <h4>Comunicação</h4>
+              <p>Instagram: <a href="https://www.instagram.com/clubeagster" target="_blank">@clubeagster</a></p>
+              <p>Igreja Adventista do Parque Europa</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-compass"></i></div>
+            <div class="info-details">
+              <h4>Como Liderar no Clube</h4>
+              <p>Para atuar na liderança, é necessário ser batizado, ter conduta exemplar, amar os jovens, concluir as classes de liderança da APS e coordenar com base no princípio de "Salvação e Serviço".</p>
+            </div>
+          </div>
+
+          <!-- Mapa de Localização (Morada Nova, 33) -->
+          <div class="contact-map-card">
+            <h4><i class="fa-solid fa-map"></i> Coordenadas Geográficas (Sede)</h4>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.75rem;">A Igreja Adventista do Parque Europa fica na Avenida Morada Nova, 33. Venha nos visitar nas reuniões aos domingos às 09h00!</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3653.6496669931885!2d-46.7327318!3d-23.6885375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce518ef3914a29%3A0xe16d3f23a54d5885!2sAv.%20Morada%20Nova%2C%2033%20-%20Jardim%20S%C3%A3o%20Luiz%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2004911-040!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" width="100%" height="220" style="border:0; border-radius: 8px; opacity: 0.85;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+          <!-- Registro Oculto de Membros -->
+          <div class="members-registry-card">
+            <button id="btn-toggle-registry" class="btn-registry-toggle">
+              <i class="fa-solid fa-folder-closed"></i> Exibir Registro Oficial de Membros
+            </button>
+            
+            <div id="registry-content" class="registry-content hidden">
+              <div class="registry-group">
+                <h5>Diretoria Geral</h5>
+                <ul class="registry-list">
+                  <li>Luciana Sodré</li>
+                  <li>Waldecir (Canadá)</li>
+                  <li>Alexandre Silva</li>
+                  <li>Rita de Cássia</li>
+                </ul>
+              </div>
+              
+              <div class="registry-group">
+                <h5>Liderança e Secretaria</h5>
+                <ul class="registry-list">
+                  <li>Camila Santos</li>
+                  <li>Marcos Oliver</li>
+                  <li>Sandra Regina</li>
+                  <li>Débora Souza</li>
+                  <li>José Carlos</li>
+                </ul>
+              </div>
+
+              <div class="registry-group">
+                <h5>Capelania e Conselheiros</h5>
+                <ul class="registry-list">
+                  <li>Eduardo Reis</li>
+                  <li>Roberto Mendes</li>
+                  <li>Clara Martins</li>
+                  <li>Rodrigo Santos</li>
+                </ul>
+              </div>
+
+              <div class="registry-group">
+                <h5>Desbravadores Ativos</h5>
+                <ul class="registry-list">
+                  <li>Lucas Almeida</li>
+                  <li>Sophia Lima</li>
+                  <li>Felipe Rodrigues</li>
+                  <li>Giovanna Rocha</li>
+                  <li>Daniel Santos</li>
+                  <li>Ana Clara</li>
+                  <li>Gustavo Silva</li>
+                  <li>Beatrice Santos</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper" data-animate="fade-left">
+          <h3>Pedido de Alistamento Oficial</h3>
+          <p>Deseja fazer parte desta força de elite? Preencha sua ficha de recrutamento abaixo para análise dos ADMs!</p>
+          
+          <form id="contact-form" class="hero-form">
+            <div class="form-group">
+              <label for="name">Nome do Recruta</label>
+              <input type="text" id="name" required placeholder="Digite seu nome completo">
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label for="age">Idade do Recruta</label>
+                <select id="age" required style="width: 100%; background: rgba(14, 14, 17, 0.5); border: 1px solid var(--border-color); border-radius: 6px; padding: 0.8rem 1rem; color: var(--text-main); font-family: var(--font-body); font-size: 0.9rem; transition: var(--transition-fast); cursor: pointer;">
+                  <option value="" disabled selected>Selecione...</option>
+                  <option value="10">10 anos</option>
+                  <option value="11">11 anos</option>
+                  <option value="12">12 anos</option>
+                  <option value="13">13 anos</option>
+                  <option value="14">14 anos</option>
+                  <option value="15">15 anos</option>
+                  <option value="16+">16+ anos (Liderança / Apoio)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="role-interest">Cargo de Interesse</label>
+                <select id="role-interest" required style="width: 100%; background: rgba(14, 14, 17, 0.5); border: 1px solid var(--border-color); border-radius: 6px; padding: 0.8rem 1rem; color: var(--text-main); font-family: var(--font-body); font-size: 0.9rem; transition: var(--transition-fast); cursor: pointer;">
+                  <option value="" disabled selected>Selecione...</option>
+                  <option value="Desbravador">Desbravador (Membro)</option>
+                  <option value="Líder de Unidade">Líder de Unidade</option>
+                  <option value="Conselheiro">Conselheiro de Apoio</option>
+                  <option value="Diretoria">Apoio na Diretoria</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="parent-name">Nome do Responsável (se menor de 18)</label>
+              <input type="text" id="parent-name" placeholder="Nome do pai, mãe ou responsável legal">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Motivação Heroica / Sinal</label>
+              <textarea id="message" required rows="3" placeholder="Por que você quer se alistar no Clube Agster? Escreva sua motivação..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fa-solid fa-shield-halved"></i> Enviar Pedido de Alistamento
+            </button>
+          </form>
+          <div id="contact-success-message" class="contact-success-message" style="display: none;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: AGRADECIMENTOS -->
+    <section id="agradecimentos" class="page-section">
+      <!-- Section Tag aligned at the same height as other sections -->
+      <div class="thanks-section-header">
+        <h2 class="section-title">Agradecimento</h2>
+<h2 class="section-title">Notas de agradecimento pela jornada com o Clube Agster</h2>
+      </div>
+
+      <!-- Split Container -->
+      <div class="thanks-split-container">
+        
+        <!-- Left Side: Image Pane -->
+        <div class="thanks-image-pane">
+          <!-- Persistent Background Video: Water -->
+          <video class="thanks-video-bg" autoplay loop muted playsinline>
+            <source src="/assets/aguafundo.mp4" type="video/mp4">
+          </video>
+          
+          <div class="thanks-image-slide active" data-slide="0">
+            <img src="/assets/agradecimento1.jpg" alt="Agradecimento 1" class="thanks-floating-img">
+          </div>
+          <div class="thanks-image-slide" data-slide="1">
+            <img src="/assets/agradecimento2.jpg" alt="Agradecimento 2" class="thanks-floating-img">
+          </div>
+          <div class="thanks-image-slide" data-slide="2">
+            <img src="/assets/agradecimento3.jpg" alt="Agradecimento 3" class="thanks-floating-img">
+          </div>
+          <div class="thanks-image-slide" data-slide="3">
+            <img src="/assets/agradecimento4.jpg" alt="Agradecimento 4" class="thanks-floating-img">
+          </div>
+        </div>
+        <div class="thanks-divider"></div>
+
+        <!-- Right Side: Content Card Pane -->
+        <div class="thanks-content-pane">
+          <!-- Persistent Background Video: Fire -->
+          <video class="thanks-video-bg" autoplay loop muted playsinline>
+            <source src="/assets/fogofundo.mp4" type="video/mp4">
+          </video>
+
+          <!-- Slide Indicator Dots -->
+          <div class="thanks-indicators">
+            <span class="indicator-dot active" data-slide="0"></span>
+            <span class="indicator-dot" data-slide="1"></span>
+            <span class="indicator-dot" data-slide="2"></span>
+            <span class="indicator-dot" data-slide="3"></span>
+          </div>
+
+          <!-- Card 1 -->
+          <div class="thanks-card-slide active" data-slide="0" style="--card-glow: var(--accent-gold-glow);">
+            <div class="thanks-content-card">
+              
+              <p>Há pouco tempo, em um vídeo, compartilhei algo que carrego com muito orgulho e gratidão: São 19 anos no mesmo clube como diretora. Alguns com carinho e bom humor, costumam brincar dizendo: "Cargo Vitalício", "a Dona do clube". Eu recebo essas palavras com afeto e leveza, por que anos de liderança representam muitos desafios, aprendizados e responsabilidades.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="thanks-card-slide next" data-slide="1" style="--card-glow: var(--accent-blue-glow);">
+            <div class="thanks-content-card">
+              
+              <p>Deus confiou a mim, e à minha liderança, meninos e meninas com a idade entre 10 e 15 anos, porque Ele sabia que somos capazes de cumprir a missão que nos foi confiada: salvar do pecado e guiar no serviço. Essa missão é o nosso norte e compromisso. Este foi mais um Campori vivido juntos, quase todos estavam presentes, fruto de muito esforço, dedicação e amor pelo Clube e por tudo que faço por ele.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="thanks-card-slide next" data-slide="2" style="--card-glow: var(--accent-gold-glow);">
+            <div class="thanks-content-card">
+              
+              <p>Cada presença ali representa para alguns e para mim, que desde o começo acreditamos que daria certo. Deixo aqui meus sinceros agradecimentos à confiança dos pais, à comissão da igreja, ao nosso Pastor Departamental Claudio Roberto, ao nosso regional Carlos, e a todos que caminham conosco apoiando, orando e acreditando nesse trabalho incrível.</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="thanks-card-slide next" data-slide="3" style="--card-glow: var(--accent-blue-glow);">
+            <div class="thanks-content-card thanks-content-card--signature">
+              
+              <p class="blessing-text">Que Deus abençoe a todos ricamente. Obrigado pelo carinho.</p>
+              <div class="signature-box">
+                <span class="signature-title">Diretora do Clube Agster</span>
+                <h3 class="signature-name">Maria Reis</h3>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+      <div class="footer-content">
+        <!-- Links Úteis (Left Column) -->
+        <div class="footer-middle">
+          <h4>Links Úteis</h4>
+          <ul>
+            <li><a href="https://www.infinitytechnologyltda.com.br/" target="_blank" rel="noopener noreferrer">Infinity Technology</a></li>
+            <li><a href="https://www.bazardosdesbravadores.com.br/" target="_blank" rel="noopener noreferrer">Bazar dos Desbravadores</a></li>
+            <li><a href="https://www.adventistas.org/pt/" target="_blank" rel="noopener noreferrer">Portal Adventista</a></li>
+          </ul>
+        </div>
+
+        <!-- Brand Details (Middle Column) -->
+        <div class="footer-left">
+          <div class="footer-brand">
+            <div class="footer-logos">
+              <img src="/assets/clubeagsterlogotipo.png" alt="Logo Agster" class="footer-logo-agster">
+              <img src="/assets/iasdpqeuropa.png" alt="Logo IASD Parque Europa" class="footer-logo-iasd">
+              <img src="/assets/fundoinfinity.png" alt="Logo Infinity" class="footer-logo-infinity">
+            </div>
+            <h3>Clube Agster</h3>
+            <p class="motto">"Salvação e Serviço"</p>
+            <div class="footer-badge">
+              <i class="fa-solid fa-award"></i> FUNDADO EM 2006
+            </div>
+          </div>
+          <p class="footer-desc">Treinando a juventude física, mental e espiritualmente desde 2006. O melhor clube da 5ª Região da Associação Paulista Sul.</p>
+        </div>
+
+        <!-- Vínculo Oficial (Right Column) -->
+        <div class="footer-right">
+          <h4>Vínculo Oficial</h4>
+          <p>Igreja Adventista do Sétimo Dia - Parque Europa APS | UCB | DSA</p>
+          <p>Infinity Technology</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 - Infinity TEchnology LTDA - Clube de Desbravadores Agster.<br>Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Floating Social Buttons -->
+  <div class="floating-social-container">
+    <a href="https://wa.me/5511986616821" target="_blank" class="floating-social-btn whatsapp" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="https://www.instagram.com/clubeagster" target="_blank" class="floating-social-btn instagram" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://www.facebook.com/Clubeagster/" target="_blank" class="floating-social-btn facebook" aria-label="Facebook">
+      <i class="fa-brands fa-facebook"></i>
+    </a>
+  </div>
+
+  <!-- Script Logic -->
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
